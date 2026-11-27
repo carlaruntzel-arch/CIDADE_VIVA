@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Segredos e configurações locais
+appsettings.Development.json
+secrets.json
+.env
+.env.*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
